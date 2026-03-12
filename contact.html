@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IronForge Fitness | Contact</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">
+          <span class="brand-badge">IF</span>
+          <span>IronForge Fitness</span>
+        </a>
+        <button class="menu-btn" aria-label="Toggle Menu">Menu</button>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="membership-plans.html">Membership Plans</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container reveal">
+          <h1 class="page-title">Contact IronForge Fitness</h1>
+          <p>Questions about memberships, classes, or personal training? Send us a message and our team will reach out within 24 hours.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="container grid contact-grid">
+          <div class="card reveal">
+            <h2>Send a Message</h2>
+            <form>
+              <input type="text" placeholder="Full Name" required />
+              <input type="email" placeholder="Email Address" required />
+              <select title="Inquiry Type" aria-label="Inquiry Type">
+                <option>General Inquiry</option>
+                <option>Membership</option>
+                <option>Personal Training</option>
+              </select>
+              <textarea placeholder="Tell us how we can help..."></textarea>
+              <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+          </div>
+          <div class="card reveal">
+            <h2>Visit Us</h2>
+            <p class="meta">127 Iron Street, Downtown Fitness District</p>
+            <p class="meta">Mon-Fri: 5:30 AM - 10:00 PM</p>
+            <p class="meta">Sat-Sun: 7:00 AM - 8:00 PM</p>
+            <iframe
+              class="map"
+              title="Gym location"
+              src="https://www.google.com/maps?q=Times+Square,+New+York&output=embed"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container cta reveal">
+          <div>
+            <h2>First Workout Is On Us</h2>
+            <p class="meta">Book a free trial session and experience the IronForge difference.</p>
+          </div>
+          <a class="btn btn-primary" href="membership-plans.html">Claim Free Session</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">&copy; <span id="year"></span> IronForge Fitness. All rights reserved.</div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
