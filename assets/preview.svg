@@ -1,0 +1,74 @@
+<svg width="1280" height="720" viewBox="0 0 1280 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">IronForge Fitness preview</title>
+  <desc id="desc">Stylized preview image of the IronForge Fitness website homepage.</desc>
+  <defs>
+    <linearGradient id="bg" x1="90" y1="60" x2="1120" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12171D"/>
+      <stop offset="1" stop-color="#0A0E12"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(206 130) rotate(35.8) scale(339.508 250.126)">
+      <stop stop-color="#FF5A1F" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FF5A1F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1080 590) rotate(180) scale(332 228)">
+      <stop stop-color="#FFD166" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFD166" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF5A1F"/>
+      <stop offset="1" stop-color="#C02600"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1280" height="720" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="720" rx="24" fill="url(#glowA)"/>
+  <rect width="1280" height="720" rx="24" fill="url(#glowB)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="36" y="32" width="1208" height="656" rx="22" fill="#0F1318" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  </g>
+
+  <rect x="36" y="32" width="1208" height="74" rx="22" fill="#131A21"/>
+  <rect x="78" y="53" width="44" height="34" rx="10" fill="url(#accent)"/>
+  <text x="92" y="77" fill="#F4F7FB" font-size="22" font-weight="700" font-family="Arial, sans-serif">IF</text>
+  <text x="140" y="77" fill="#F4F7FB" font-size="26" font-weight="700" font-family="Arial, sans-serif">IronForge Fitness</text>
+
+  <rect x="846" y="59" width="66" height="16" rx="8" fill="#9AA6B7" fill-opacity="0.25"/>
+  <rect x="932" y="59" width="88" height="16" rx="8" fill="#9AA6B7" fill-opacity="0.25"/>
+  <rect x="1040" y="59" width="108" height="16" rx="8" fill="#9AA6B7" fill-opacity="0.25"/>
+  <rect x="1168" y="54" width="44" height="26" rx="13" fill="url(#accent)"/>
+
+  <text x="84" y="174" fill="#FFD166" font-size="18" font-weight="700" font-family="Arial, sans-serif" letter-spacing="2">BUILD STRENGTH. BUILD DISCIPLINE.</text>
+  <text x="84" y="250" fill="#F4F7FB" font-size="64" font-weight="800" font-family="Arial, sans-serif">Forge The Body</text>
+  <text x="84" y="318" fill="#F4F7FB" font-size="64" font-weight="800" font-family="Arial, sans-serif">You Are Proud To Wear</text>
+
+  <text x="84" y="375" fill="#9AA6B7" font-size="24" font-family="Arial, sans-serif">Elite coaching, modern equipment, and a serious fitness community.</text>
+  <text x="84" y="408" fill="#9AA6B7" font-size="24" font-family="Arial, sans-serif">Built for transformation, strength, and consistency.</text>
+
+  <rect x="84" y="452" width="160" height="52" rx="26" fill="url(#accent)"/>
+  <text x="124" y="485" fill="#FFFFFF" font-size="22" font-weight="700" font-family="Arial, sans-serif">Join Now</text>
+
+  <rect x="262" y="452" width="184" height="52" rx="26" fill="#1A212A" stroke="#2A3441"/>
+  <text x="304" y="485" fill="#F4F7FB" font-size="22" font-weight="700" font-family="Arial, sans-serif">Programs</text>
+
+  <rect x="720" y="144" width="444" height="332" rx="24" fill="#1B222B"/>
+  <rect x="736" y="160" width="412" height="300" rx="18" fill="#232D39"/>
+  <circle cx="944" cy="284" r="82" fill="#2B3642"/>
+  <rect x="897" y="202" width="94" height="170" rx="44" fill="#FF5A1F" fill-opacity="0.88"/>
+  <circle cx="944" cy="187" r="34" fill="#FFD166" fill-opacity="0.88"/>
+  <rect x="1044" y="410" width="138" height="92" rx="18" fill="#171D24" stroke="#2A3441"/>
+  <text x="1075" y="453" fill="#F4F7FB" font-size="34" font-weight="800" font-family="Arial, sans-serif">1,200+</text>
+  <text x="1074" y="481" fill="#9AA6B7" font-size="18" font-family="Arial, sans-serif">Active Members</text>
+
+  <text x="84" y="586" fill="#F4F7FB" font-size="34" font-weight="800" font-family="Arial, sans-serif">Workout Programs</text>
+  <text x="84" y="618" fill="#9AA6B7" font-size="20" font-family="Arial, sans-serif">Strength. HIIT. Athletic performance.</text>
+
+  <rect x="84" y="640" width="210" height="24" rx="12" fill="#FF5A1F" fill-opacity="0.85"/>
+  <rect x="312" y="640" width="210" height="24" rx="12" fill="#FFD166" fill-opacity="0.8"/>
+  <rect x="540" y="640" width="210" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="768" y="640" width="210" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="996" y="640" width="168" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.14"/>
+</svg>
